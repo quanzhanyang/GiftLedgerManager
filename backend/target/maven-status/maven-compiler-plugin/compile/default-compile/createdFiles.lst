@@ -1,0 +1,7 @@
+com\demo\ledger\config\CorsConfig.class
+com\demo\ledger\entity\GiftRecord.class
+com\demo\ledger\controller\GiftRecordController.class
+com\demo\ledger\GiftLedgerApplication.class
+com\demo\ledger\config\GlobalExceptionHandler.class
+com\demo\ledger\repository\GiftRecordRepository.class
+com\demo\ledger\service\GiftRecordService.class
